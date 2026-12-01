@@ -1,2 +1,2 @@
 # Olamundo
-Primeiro Repositório
+Primeiro Repositório do curso de Gitgub do Gustavo Guanabara
